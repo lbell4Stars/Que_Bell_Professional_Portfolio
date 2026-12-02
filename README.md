@@ -1,4 +1,6 @@
-# LaQuesha Bell — Portfolio
+# LaQuesha [QUE] Bell — Portfolio
+
+Project Manager and Analyst (the best of both worlds).
 
 A static HTML/CSS portfolio designed with a dark evergreen, charcoal, and gold editorial visual direction.
 
@@ -8,6 +10,9 @@ A static HTML/CSS portfolio designed with a dark evergreen, charcoal, and gold e
 - BEATDROP — rhythm-based typing game and Future Project 05 concept.
 - Resume — `Que_Analyst.doc`, available from the portfolio contact section.
 - Project management resume — `Que_PM.doc`, available from the portfolio contact section.
+
+## QR code
+Open [qr.html](qr.html) to display the portfolio QR code. Scanning it opens the portfolio homepage.
 
 ## Run locally
 Open `index.html` in a browser. To use the OneTouch demo, open `onetouch/index.html` from the same folder. The demo uses its local generated mock API and does not require a live company system.
