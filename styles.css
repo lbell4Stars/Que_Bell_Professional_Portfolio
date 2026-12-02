@@ -7,17 +7,9 @@
 .project-card{position:relative}
 .project-visual{background:#0a1710!important;border:1px solid rgba(196,154,84,.32)}
 .project-visual:after{opacity:.55}
-.project-visual>* ,.project-meta>*{visibility:hidden}
 .parachute-drop{position:absolute;z-index:5;right:18px;top:-18px;width:100px;min-height:112px;color:var(--gold2);text-align:center;transform-origin:50% 0;opacity:0;visibility:hidden;filter:drop-shadow(0 5px 12px rgba(196,154,84,.13))}
 .parachute-canvas{display:block;width:66px;height:54px;margin:0 auto;overflow:visible;fill:none;stroke:var(--gold2);stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}
 .drop-project{display:inline-flex;margin-top:0;padding:4px 9px;border:1px solid rgba(196,154,84,.5);background:rgba(7,16,12,.94);border-radius:999px;font-size:7px;letter-spacing:.13em;text-transform:uppercase;color:var(--gold2)}
-.reveal-onetouch .project-visual>* ,.reveal-onetouch .project-meta>* ,.reveal-onetouch .parachute-drop,.reveal-beatdrop .project-visual>* ,.reveal-beatdrop .project-meta>* ,.reveal-beatdrop .parachute-drop,.reveal-tecla .project-visual>* ,.reveal-tecla .project-meta>* ,.reveal-tecla .parachute-drop,.reveal-email,.reveal-linkedin,.reveal-analyst,.reveal-pm{animation:landing-reveal .8s ease-out 1 forwards;opacity:0;visibility:hidden}
-.reveal-onetouch .project-visual>*{animation-delay:3.8s}.reveal-onetouch .project-meta>*{animation-delay:4s}.reveal-onetouch .parachute-drop{animation-delay:3.3s}
-.reveal-beatdrop .project-visual>*{animation-delay:7.8s}.reveal-beatdrop .project-meta>*{animation-delay:8s}.reveal-beatdrop .parachute-drop{animation-delay:7.3s}
-.reveal-tecla .project-visual>*{animation-delay:12.2s}.reveal-tecla .project-meta>*{animation-delay:12.4s}.reveal-tecla .parachute-drop{animation-delay:11.7s}
-.reveal-email{animation-delay:17s}.reveal-linkedin{animation-delay:21s}.reveal-analyst{animation-delay:25s}.reveal-pm{animation-delay:29s}
-@keyframes landing-reveal{0%{opacity:0;visibility:hidden;transform:translateY(-12px)}1%{visibility:visible}100%{opacity:1;visibility:visible;transform:translateY(0)}}
-@keyframes gold-plane-route{0%{left:-8%;top:1%;transform:rotate(4deg)}10%,15%{left:78%;top:7%;transform:rotate(7deg)}22%,27%{left:12%;top:26%;transform:rotate(178deg)}34%,39%{left:78%;top:42%;transform:rotate(5deg)}47%,53%{left:12%;top:57%;transform:rotate(178deg)}61%,67%{left:78%;top:72%;transform:rotate(5deg)}74%,80%{left:12%;top:83%;transform:rotate(178deg)}88%{left:78%;top:94%;transform:rotate(5deg)}100%{left:110%;top:98%;transform:rotate(5deg)}}
 .contact-links.boarding-passes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:980px;margin:34px auto 0}
 .boarding-pass{min-height:150px;border:1px solid rgba(196,154,84,.42)!important;border-bottom:1px solid rgba(196,154,84,.42)!important;border-radius:12px;padding:15px 12px 12px;background:linear-gradient(135deg,#102019,#09130f);text-align:left;position:relative;overflow:hidden;transition:transform .25s ease,border-color .25s ease}
 .boarding-pass:before{content:"";position:absolute;right:-22px;top:-28px;width:92px;height:92px;border:1px solid rgba(196,154,84,.14);border-radius:50%;box-shadow:0 0 0 12px rgba(196,154,84,.025)}
@@ -30,18 +22,12 @@
 @media(prefers-reduced-motion:reduce){.flight-plane{animation:none;left:8%;top:4%}.project-visual>* ,.project-meta>*,.parachute-drop,.reveal-email,.reveal-linkedin,.reveal-analyst,.reveal-pm{animation:none!important;opacity:1!important;visibility:visible!important;transform:none!important}}
 
 
-/* Final sequential airplane landings: blank destinations until arrival */
+/* Airplane flight path */
 .portfolio-main{position:relative;isolation:isolate}
 .flight-layer{position:absolute;inset:0;z-index:30;pointer-events:none;overflow:visible}
-.flight-plane{position:absolute;left:0;top:0;width:72px;height:auto;fill:none;stroke:var(--gold2,#d5b477);stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 7px rgba(226,193,138,.38));transform:translate(-110px,25px);will-change:transform,opacity}
-/* Empty project frames stay visible; their words and descriptions wait for landing. */
+.flight-plane{position:absolute;left:0;top:0;width:72px;height:auto;fill:none;stroke:var(--gold2,#d5b477);stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 7px rgba(226,193,138,.38));transform:translate(-110px,25px);animation:none;will-change:transform}
 .project-card{position:relative}
 .project-card .project-visual{background:#0a1710!important;border:1px solid rgba(196,154,84,.35)!important}
-.project-card .project-visual>* ,.project-card .project-meta>*{opacity:0;visibility:hidden;transition:opacity .65s ease,visibility .65s ease}
-.project-card.is-landed .project-visual>* ,.project-card.is-landed .project-meta>*{opacity:1;visibility:visible}
-/* Boarding pass outlines are visible from the start, contents arrive one by one. */
 .boarding-pass{opacity:1!important;visibility:visible!important;position:relative}
-.boarding-pass>*{opacity:0;visibility:hidden;transition:opacity .65s ease,visibility .65s ease}
-.boarding-pass.is-landed>*{opacity:1;visibility:visible}
 .boarding-pass{border:1px solid rgba(196,154,84,.42)!important;background:linear-gradient(135deg,#102019,#09130f)!important}
 @media(prefers-reduced-motion:reduce){.project-card .project-visual>* ,.project-card .project-meta>* ,.boarding-pass>*{opacity:1!important;visibility:visible!important}.flight-plane{display:none!important}}

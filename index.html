@@ -111,30 +111,23 @@
       '.reveal-email', '.reveal-linkedin', '.reveal-analyst', '.reveal-pm'
     ];
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduce) { stops.forEach(s => document.querySelector(s)?.classList.add('is-landed')); plane.hidden = true; return; }
-    const pause = ms => new Promise(r => setTimeout(r, ms));
+    if (reduce) { plane.hidden = true; return; }
     const point = el => {
       const r=el.getBoundingClientRect(), b=layer.getBoundingClientRect();
-      return {x:r.left-b.left+r.width/2-plane.offsetWidth/2, y:r.top-b.top+Math.min(r.height/2,55)-plane.offsetHeight/2};
+      const planeBounds=plane.getBoundingClientRect();
+      return {x:r.left-b.left+r.width/2-planeBounds.width/2, y:r.top-b.top+Math.min(r.height/2,55)-planeBounds.height/2};
     };
-    (async () => {
-      await pause(700);
-      let current={x:-100,y:30};
-      for (const selector of stops) {
-        const target=document.querySelector(selector); if(!target) continue;
-        const p=point(target), angle=Math.atan2(p.y-current.y,p.x-current.x)*180/Math.PI;
-        const anim=plane.animate([
-          {transform:`translate(${current.x}px,${current.y}px) rotate(${angle}deg)`},
-          {transform:`translate(${p.x}px,${p.y}px) rotate(${angle}deg)`}
-        ],{duration:1650,easing:'cubic-bezier(.45,0,.2,1)',fill:'forwards'});
-        try { await anim.finished; } catch(e) { break; }
-        current=p;
-        target.classList.add('is-landed');
-        await pause(850);
-      }
-      await pause(500);
-      plane.animate([{opacity:1},{opacity:0}],{duration:700,fill:'forwards'});
-    })();
+    const points=stops
+      .map(selector => document.querySelector(selector))
+      .filter(Boolean)
+      .map(point);
+    if (points.length < 2) { plane.hidden = true; return; }
+    const route=points.map((current,index) => {
+      const next=points[(index+1)%points.length];
+      const angle=Math.atan2(next.y-current.y,next.x-current.x)*180/Math.PI;
+      return {transform:`translate(${current.x}px,${current.y}px) rotate(${angle}deg)`};
+    });
+    plane.animate(route,{duration:points.length*650,easing:'linear',iterations:Infinity});
   };
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run,{once:true}); else run();
 })();
