@@ -1,18 +1,40 @@
-# LaQuesha [QUE] Bell — Portfolio
+LaQuesha [QUE] Bell
 
-Project Manager and Analyst (the best of both worlds).
+Professional Title:
 
-A static HTML/CSS portfolio designed with a dark evergreen, charcoal, and gold editorial visual direction.
+Project Manager | Business Analyst | Technology Enthusiast
 
-## Projects included
-- OneTouch — interactive ticket-workspace concept using generated fictional demo data.
-- Tecla — Spanish language and touch-typing game concept, displayed at Tech Expo on 12.2.26.
-- BEATDROP — rhythm-based typing game and Future Project 05 concept.
-- Resume — `Que_Analyst.doc`, available from the portfolio contact section.
-- Project management resume — `Que_PM.doc`, available from the portfolio contact section.
+Role Description:
 
-## QR code
-Open [qr.html](qr.html) to display the portfolio QR code. Scanning it opens the portfolio homepage.
+I bring a project management mindset with an analytical approach to solving problems. I connect business needs, people, processes, and technology to help turn ideas into practical solutions. I enjoy organizing projects, identifying opportunities for improvement, analyzing information, and bringing ideas to life.
 
-## Run locally
-Open `index.html` in a browser. To use the OneTouch demo, open `onetouch/index.html` from the same folder. The demo uses its local generated mock API and does not require a live company system.
+What I Built:
+
+I enjoy building solutions that make everyday tasks easier, connect people with information, and turn ideas into something useful. My projects combine creativity, technology, data, and problem-solving. Whether developing an application, creating an interactive learning experience, or coordinating a project, I enjoy taking an idea from concept to execution.
+
+How I Work:
+- Connect: Understand the people, business needs, and the problem.
+- Organize: Break ideas into manageable steps, requirements, and deliverables.
+- Analyze: Look at the data, identify gaps, and find opportunities.
+- Collaborate: Communicate, share ideas, and work through challenges.
+- Build: Turn concepts into solutions through planning, testing, and continuous improvement.
+
+
+Credentials
+- B.A. Business Administration – Project Management Concentration, Strayer University
+- i.c.Stars Milwaukee – Technology, Business & Leadership Program
+- Project Coordination & Management
+- Business Analysis & Quality Assurance
+- Data Analysis & Reporting
+- Agile & Scrum Project Practices
+- Technical Support & Troubleshooting
+
+Tech Stack
+I would display your tools in categories so employers can quickly see your range.
+Category	Technologies
+Project Management	Jira, Agile, Scrum
+Data & Analysis	SQL, Tableau, Excel
+Development	HTML, CSS, JavaScript
+Collaboration	GitHub, Microsoft 365, Teams
+Technical Support	Windows, Active Directory, ServiceNow
+AI Tools	ChatGPT, Gemini, Microsoft Copilot

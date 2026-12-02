@@ -31,3 +31,11 @@
 .boarding-pass{opacity:1!important;visibility:visible!important;position:relative}
 .boarding-pass{border:1px solid rgba(196,154,84,.42)!important;background:linear-gradient(135deg,#102019,#09130f)!important}
 @media(prefers-reduced-motion:reduce){.project-card .project-visual>* ,.project-card .project-meta>* ,.boarding-pass>*{opacity:1!important;visibility:visible!important}.flight-plane{display:none!important}}
+
+/* Suitcase-outline styling for the contact and resume links */
+.contact-links.boarding-passes{gap:16px}
+.boarding-pass{min-height:170px;margin-top:14px;padding:30px 14px 14px;clip-path:none;border:1px solid rgba(196,154,84,.58)!important;border-radius:14px;background:linear-gradient(145deg,#17291d,#09130f 72%)!important;box-shadow:inset 0 0 0 1px rgba(196,154,84,.12);overflow:visible}
+.boarding-pass:before{content:"";position:absolute;left:calc(50% - 23px);top:-15px;width:44px;height:15px;border:2px solid rgba(196,154,84,.72);border-bottom:0;border-radius:8px 8px 0 0;pointer-events:none}
+.boarding-pass:after{content:"";position:absolute;left:calc(50% - 15px);top:-9px;width:28px;height:9px;border:1px solid rgba(196,154,84,.45);border-bottom:0;border-radius:5px 5px 0 0;pointer-events:none}
+.boarding-pass .pass-route{padding-top:7px;border-top:1px solid rgba(196,154,84,.32)}
+.boarding-pass:hover{border-color:var(--gold2)!important;transform:translateY(-4px)}

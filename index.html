@@ -15,7 +15,7 @@
   <nav class="navbar">
     <a class="brand" href="#top"><span class="brand-mark">Q</span><span>LAQUESHA [QUE] BELL</span></a>
     <div class="nav-links">
-      <a href="#vision">Vision</a><a href="#projects">Selected work</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a href="#vision">Vision</a><a href="#projects">Selected work</a><a href="#about">About</a><a href="#contact">Contact</a><a href="qr.html">QR Code</a>
     </div>
   </nav>
 
@@ -97,6 +97,7 @@
   </main>
   <footer>
     <span>LAQUESHA [QUE] BELL · PORTFOLIO</span>
+    <a href="qr.html">QR CODE</a>
     <span>© 2026 · BUILT WITH PURPOSE</span>
   </footer>
 <script>
@@ -127,7 +128,7 @@
       const angle=Math.atan2(next.y-current.y,next.x-current.x)*180/Math.PI;
       return {transform:`translate(${current.x}px,${current.y}px) rotate(${angle}deg)`};
     });
-    plane.animate(route,{duration:points.length*650,easing:'linear',iterations:Infinity});
+    plane.animate(route,{duration:points.length*2100,easing:'linear',iterations:Infinity});
   };
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run,{once:true}); else run();
 })();
